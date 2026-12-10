@@ -48,6 +48,6 @@ Je conçois des applications web et mobiles complètes, de la modélisation de b
 ### 📫 Contact & Liens
 
 - 📄 **CV (PDF) :** [Télécharger mon CV](https://github.com/IllonaSab/IllonaSab/blob/main/Illona_SABOUNDJIAN_CV.pdf)
-- 🌐 **Portfolio :** [portfolio-is-phi.vercel.app](https://https://illona-saboundjian.vercel.app/)
+- 🌐 **Portfolio :** [illona-saboundjian.vercel.app](https://https://illona-saboundjian.vercel.app/)
 - 💼 **LinkedIn :** [linkedin.com/in/illona-saboundjian](https://www.linkedin.com/in/illona-saboundjian/)
 - 📍 **Disponibilité :** Immédiate (CDI) • Île-de-France ou mobile en région
